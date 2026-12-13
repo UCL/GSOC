@@ -1,6 +1,12 @@
+contact: open.source+gsoc@ucl.ac.uk
 title: Google Summer of Code
 short: GSOC
 
 # Build settings
 markdown: kramdown
+
+remote_theme: UCL-ARC/indigo-jekyll
+
+plugins:
+  - jekyll-remote-theme
 
