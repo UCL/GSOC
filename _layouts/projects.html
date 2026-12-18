@@ -1,0 +1,42 @@
+
+{% capture body_class %}layout-vertical layout-vertical--nav-1col{% endcapture %}
+
+{% capture content_body %}
+
+    {{ content }}
+
+{% capture year %}{{ page.season }}{% endcapture %}
+
+{{ page.season }} is today!
+
+{% assign groups = site.projects %}
+{% assign notwanted = "next,content,previous,output,excerpt,draft" %}
+
+{{ groups.label }} are those.
+{% for project in groups %}
+{% if project.relative_path contains year %}
+{% if project.id contains "0info" %}
+<h2><img src="{{project.logo}}" style="height:30px;vertical-align:button;">{{project.name}}</h2>
+<p> {{project.purpose}}</p>
+{{project.links}}
+</br>
+ {{ project.content }}
+{% else %}
+<h3>{{project.project}} (difficulty: {{project.difficulty}}, size: {{project.project_size}})</h3>
+{{project.mentors}}</br>
+{{project.description}} ({{project.tags}}) </br>
+<details><summary>Requirements and Details</summary>
+<h4> requirements </h4>
+{{project.requirements}} </br>
+{{project.content}}
+</details>
+{% endif %}
+{% endif %}
+
+{% endfor %}
+
+{% endcapture %}
+
+
+{% include base.html %}
+

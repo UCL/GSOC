@@ -4,39 +4,60 @@ title: Google Summer of Code with UCL
 #short: GSOC
 ---
 
-#  <img src="https://summerofcode.withgoogle.com/static/img/summer-of-code-logo.svg" alt="GSOC" style="vertical-align: text-top"> Google Summer of Code with UCL RSDG
+#  Google Summer of Code with UCL's OSPO
 
+With the [Google Summer of Code][gsoc] (GSOC),
+Google funds new contributors to work on open source projects during the summer.
 
-With the [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSOC),
-Google funds students to work on open source projects during their summer
-break.
-
-This year UCL is applying to participate in this amazing programme. Mentoring
-will be provided by the [Research Software Development
-Group](https://www.ucl.ac.uk/research-it-services/research-software-development).
-RSDG's goal is to help researchers produce high quality research software.
-We've got our hands dirty coding open-source software with UCL researchers from
-all domains of knowledge, whether with archaeologists and astronomers, or
-chemists and medical doctors.
-
-For this year - our first time applying to participate at GSOC - we are proposing
-three of our projects:
-
-* [cleanEHR](https://github.com/CC-HIC/cleanEHR) - an extensible set of R
-libraries to help doctors analyse data for health systems, especially critical
-care
-* [ORACC](http://oracc.org) - a set of tools to transcribe archaeological
-cuneiform texts and test their lemmatization
-* [BASP](http://basp.eps.hw.ac.uk) - Signal compression and processing for biomedical and
-  astronomical data
+This year [UCL's Open Source Programme Office][ospo] is applying to
+participate in this amazing programme.
+Mentoring will be provided by the [Researchers and developers
+from across the university](./mentors/).
 
 ## That's cool... How do I participate?
 
-First you need to meet Google's [eligibility
-criteria](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation)
-- in short, you need to be a student!
+<div class="content-box news-summary">
+
+⚠️⚠️⚠️ 
+
+We are applying to be a mentoring organisation.
+we will know whether we are accepted in mid Feb.
+Nevertheless, you are welcome to contact us.
+
+⚠️⚠️⚠️ 
+
+</div>
+
+First you need to meet Google's [eligibility criteria][gsoc-eligibility].
+Be aware, that you can't participate as contributor with us if you are
+a student or staff at UCL
 
 Then you should look at the [project ideas](ideas/), [contact
 us](https://groups.google.com/d/forum/ucl-gsoc), plan [your
 application](application/) and discuss it with the mentors.  Finally, don't
-forget to submit it before the 3rd of April!
+forget to submit it before the 20th of April!
+
+## I want to mentor... What's required?
+
+We are collecting ideas for different open-source projects that are
+being developed at UCL.  If you are a member of UCL developing any
+type of open-source, then [create a pull-request with your idea as
+indicated in the repository][propose-idea].
+Be aware of [the responsibilities as a mentor][gsoc-mentor-resp], and read the
+[mentor guide][gsoc-mentor-guide].
+Don't doubt to ask the org-organisers for this year who have large
+experience mentoring under this program.
+
+Note that we require two mentors per project! This is mostly so that
+each of you can take holidays (or any other unexpected situation)
+during the programme without affecting its development.
+
+
+<!-- links -->
+[gsoc]: https://summerofcode.withgoogle.com/
+[gsoc-eligibility]: https://developers.google.com/open-source/gsoc/faq#tips_for_applying_to_gsoc_-_please_read_first
+[gsoc-mentor-resp]: https://developers.google.com/open-source/gsoc/help/responsibilities#mentor_responsibilities
+[gsoc-mentor-guide]: https://google.github.io/gsocguides/mentor/
+[ospo]: https://github-pages.ucl.ac.uk/open-source/ospo/
+[propose-idea]: https://github.com/UCL/GSOC#gsoc-website
+

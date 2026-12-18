@@ -1,0 +1,23 @@
+---
+# Delete any subfield that you are not using.
+# Add the group name
+name: ...
+# Explain in one line the purpose of the group/software
+purpose: ...
+# Add links to the team/repository/... (all are optional, but we recommend to provide at least one)
+links:
+  # is there a UCL page for the team
+  ucl: ...
+  # Is the software under a public repository (github, codeberg, ...)
+  forge: ...
+# Provide what would be the preferred contact method of the organisation. (all are optional, but we recommend a public forum)
+contact:
+  # a google group or discussions forum
+  forum: ...
+  # a chat platform
+  chat: ...
+  # an email address (highly discouraged)
+  email: ...
+---
+
+<!-- In the lines below you can provide if desired more extensive explanation about your team/group using markdown format -->

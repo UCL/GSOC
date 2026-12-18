@@ -1,0 +1,37 @@
+<!-- {{mentor | inspect }} -->
+<div class="four-column">
+  <div class="card">
+    <img class="media-object pull-left"
+	 {% if mentor.ucl %}
+	 src="{{ mentor.ucl | prepend: 'https://profiles.ucl.ac.uk/' | append: '/thumbnail' }}" alt="{{mentor[0]}}"
+	 {% elsif mentor.github %}
+	 src="{{ mentor.github | prepend: 'https://github.com/' | append: '.png' }}" alt="{{mentor[0]}}"
+	 {% else %}
+	 src="https://github.com/octocat.png" alt="{{mentor[0]}}"
+	 {% endif %}
+      style="width: 100px; border-radius: 50px;" />
+  </div>
+  <div class="card-container">
+    {{ mentor.name }}
+      <div class="icon">
+	{% if mentor.github  %}
+          <a href="{{ mentor.github | prepend: 'https://github.com/' }}" target="_blank">
+                  <span class="icon  icon--github">
+                      <svg viewBox="0 0 16 16">
+                          <path fill="#333333" d="{{ site.data.icons.gh_logo }}"/>
+                      </svg>
+                  </span>
+  	    <!-- <i class="fa fa-github"></i> -->
+          </a>
+	{% endif %}
+	{% if mentor.ucl  %}
+          <a href="{{ mentor.ucl | prepend: 'https://profiles.ucl.ac.uk/' }}" target="_blank">
+  	    <!-- <i class="fa fa-link"></i> -->
+  	    <i class="fa fa-building-columns"></i>
+          </a>
+	{% endif %}
+      </div>
+    <p> ({{mentor.department}})
+    </p>
+  </div>
+</div>
